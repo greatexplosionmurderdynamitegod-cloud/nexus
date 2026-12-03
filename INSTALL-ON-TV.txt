@@ -1,0 +1,36 @@
+NEXUS 7 - putting it on the Hisense 55Q7S
+==========================================
+
+What's in this folder (541 MB)
+  index.html   the whole launcher
+  assets/      fonts
+  media/       1080p scenes, posters, scene sounds
+  media4k/     4K scenes (TV-safe: H.264 High 5.1, 30 fps, ~20 Mbps)
+  .nojekyll    tells GitHub Pages to serve every file as-is (keep it)
+
+1) Put it online (free, once)
+  - The 4K files are 25-63 MB, and github.com's drag-and-drop upload stops at 25 MB,
+    so use GitHub Desktop (free): desktop.github.com
+  - GitHub Desktop > File > New repository > name: nexus > Local path: Downloads
+    (pick "NEXUS-TV" as the folder, or copy everything into the new repo folder)
+  - Commit to main > Publish repository > untick "Keep this code private"
+  - On github.com open the repo > Settings > Pages > Source: Deploy from a branch >
+    main / (root) > Save. After 1-2 minutes your address is:
+        https://<your-username>.github.io/nexus/
+
+2) Open it on the TV
+  - Home > Browser (VIDAA) > type the address above > OK
+  - Add it to the browser's bookmarks / home so it's one click next time
+  - First launch: press OK once so the TV allows sound
+
+3) Remote cheat sheet
+  arrows + OK   move / open           Back      back / close
+  red           search               green     music card
+  yellow        pin an app to dock   blue      next scene
+  Play/Pause    music
+
+4) If something feels off
+  - 4K stutters      Settings > Video quality > 1080p
+  - Laggy motion     Settings > Motion > TV-light (default on the TV)
+  - Music card gone  the small music button bottom-left brings it back
+  - Changed a file   re-commit in GitHub Desktop; the TV picks it up on reload
